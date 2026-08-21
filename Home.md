@@ -28,3 +28,8 @@ Neste exemplo, uma sala possui dois sofás, cada um próximo a uma lâmpada. A l
 ###Exemplo 2
 <img width="1040" height="687" alt="image" src="https://github.com/user-attachments/assets/e2596a69-4e37-4012-bb28-0b2558eb1b56" />
 Neste exemplo, as cores das duas luzes são alteradas para suas respectivas cores opostas no espectro RGB, enquanto a intensidade é aumentada significativamente. A mudança cria um contraste muito mais evidente entre as luzes e os objetos, destacando como a cor e a intensidade de uma Point Light podem modificar drasticamente a aparência de uma cena.
+
+##Conclusão
+Conclusão
+
+A iluminação é um elemento essencial no desenvolvimento de jogos 3D, pois influencia diretamente a atmosfera, a ambientação e a percepção dos cenários. Saber utilizar diferentes tipos de luz, cores, intensidades e direções permite criar ambientes mais realistas, dramáticos ou imersivos. Dessa forma, o domínio da iluminação não apenas melhora a aparência visual do jogo, mas também contribui para sua qualidade, identidade e experiência do jogador.
